@@ -1,0 +1,17 @@
+# Сборка Maven
+target/
+
+# Журналы приложения
+logs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Файлы Excel, созданные при проверке работы программы
+*.xlsx
+
+# Системные файлы
+.DS_Store
+Thumbs.db
